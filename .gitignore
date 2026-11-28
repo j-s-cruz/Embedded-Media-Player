@@ -1,0 +1,9 @@
+# Keil build output
+Obj/
+Lst/
+*.dep
+
+# Keil per-user window layout and project backups
+*.uvgui.*
+*.uvguix.*
+*.saved_uv4
